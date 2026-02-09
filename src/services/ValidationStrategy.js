@@ -7,7 +7,7 @@ class ValidationStrategy {
 class ReservationValidationStrategy extends ValidationStrategy {
   validate(data) {
     const errors = [];
-    const maxSeats = 10; // As per problem statement
+    const maxSeats = 10; 
     
     if (!data.partnerId || typeof data.partnerId !== 'string' || data.partnerId.trim() === '') {
       errors.push('partnerId is required and must be a non-empty string');
